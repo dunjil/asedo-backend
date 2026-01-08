@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Backend Status</title>
+</head>
+<body>
+    <h1>ASEDO Backend API</h1>
+    <p>If you see this, the Python app is NOT running.</p>
+    <p>You need to:</p>
+    <ol>
+        <li>Go to cPanel → "Setup Python App"</li>
+        <li>Create a new Python application</li>
+        <li>Set Application Root to: /home/asedrupq/backend.asedoenergygroup.com</li>
+        <li>Set Startup File to: passenger_wsgi.py</li>
+        <li>Click "Create" and then "Restart"</li>
+    </ol>
+    <p>Once running, you should see JSON responses at <a href="/api/projects">/api/projects</a></p>
+</body>
+</html>

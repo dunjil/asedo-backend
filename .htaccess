@@ -1,0 +1,25 @@
+# Passenger Configuration
+PassengerEnabled On
+PassengerAppRoot /home/asedrupq/backend.asedoenergygroup.com
+PassengerStartupFile passenger_wsgi.py
+PassengerAppType wsgi
+PassengerPython /home/asedrupq/virtualenv/backend.asedoenergygroup.com/3.10/bin/python
+PassengerBaseURI /
+
+# Force application startup
+PassengerStartTimeout 600
+PassengerLoadShellEnvvars off
+
+# Disable directory listing and indexing
+Options -Indexes -MultiViews +FollowSymLinks
+
+# Don't serve index files - everything goes through WSGI
+DirectoryIndex disabled
+
+# Serve uploaded files directly
+<FilesMatch "\.(jpg|jpeg|png|gif|pdf|webp|avif)$">
+    <IfModule mod_headers.c>
+        Header set Cache-Control "public, max-age=31536000"
+    </IfModule>
+    Require all granted
+</FilesMatch>

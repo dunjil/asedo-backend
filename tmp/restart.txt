@@ -1,0 +1,2 @@
+This file triggers Passenger restart when touched.
+To restart the app: touch tmp/restart.txt

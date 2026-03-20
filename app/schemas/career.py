@@ -7,6 +7,7 @@ class CareerBase(BaseModel):
     department: str
     location: str
     employment_type: str
+    description: str = ""
     published: bool = False
 
 class CareerCreate(CareerBase):
@@ -17,6 +18,7 @@ class CareerUpdate(BaseModel):
     department: Optional[str] = None
     location: Optional[str] = None
     employment_type: Optional[str] = None
+    description: Optional[str] = None
     published: Optional[bool] = None
     created_at: Optional[datetime] = None
 
